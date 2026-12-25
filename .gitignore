@@ -6,6 +6,7 @@ data/private/
 *.xlsm
 rtp_volatility_dashboard_interview_guide.docx
 rtp_volatility_dashboard_interview_guide.pdf
+data/processed/review_status.csv
 ~$*
 
 # Regenerable synthetic inputs and local database
