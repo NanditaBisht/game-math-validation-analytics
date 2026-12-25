@@ -1,0 +1,29 @@
+# Real / confidential data: never commit
+data/raw_original/
+data/private/
+*.xlsx
+*.xls
+*.xlsm
+rtp_volatility_dashboard_interview_guide.docx
+rtp_volatility_dashboard_interview_guide.pdf
+~$*
+
+# Regenerable synthetic inputs and local database
+data/raw/
+data/processed/*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
